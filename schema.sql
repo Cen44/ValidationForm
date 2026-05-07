@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS ice_activity4
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE ice_activity4;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  full_name VARCHAR(80) NOT NULL,
+  email VARCHAR(120) NOT NULL UNIQUE,
+  course VARCHAR(80) NOT NULL,
+  phone VARCHAR(20) NOT NULL,
+  edit_token CHAR(64) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
